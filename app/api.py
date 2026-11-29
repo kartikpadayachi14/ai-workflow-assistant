@@ -100,7 +100,7 @@ def search_documents(query: str):
 @app.get("/ask")
 def ask_question(query: str):
 
-    retrieved_docs = vector_store.search(query)
+    retrieved_docs = vector_store.hybrid_search(query)
 
     answer = generate_answer(query, retrieved_docs)
 

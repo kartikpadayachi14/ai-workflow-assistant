@@ -1,7 +1,7 @@
 from transformers import pipeline
 
 summarizer = pipeline(
-    "text-generation",
+    "text2text-generation",
     model="google/flan-t5-small"
 )
 

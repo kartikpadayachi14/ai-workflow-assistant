@@ -9,12 +9,12 @@ task = detect_task(user_input)
 
 if task == "summarization":
 
-    text = input("Enter text:/n")
+    text = input("Enter text:\n")
 
     result = summarize_text(text)
 
     print("\n ==== SUMMARY =====")
-    print(summary)
+    print(result)
 
 elif task == "email_generation":
 

@@ -26,7 +26,7 @@ Generate summaries from uploaded documents using transformer models.
 Generate professional emails using Hugging Face models.
 
 4,Retrieval Evaluation
-Evaluate whether retrieved documents contain expected information.
+Simple keyword check: does a retrieved chunk contain the expected term?
 
 5,Docker Support
 Run the complete application inside Docker containers.
@@ -40,6 +40,11 @@ uvicorn app.api:app --reload
 *. Docker Commands
 docker build -t ai-workflow-assistant .
 docker run -p 8000:8000 ai-workflow-assistant
+
+Known limitations
+
+- Summarization and email generation use small FLAN-T5 models, so output quality is basic.
+- Retrieval evaluation (evaluation.py) is a keyword check on a handful of queries, not a full benchmark.
 
 Example Workflow
 -Upload a PDF

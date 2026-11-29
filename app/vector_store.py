@@ -35,7 +35,7 @@ class VectorStore:
 
             self.tokenized_docs.append(tokens)
 
-            self.bm25 = BM250kapi(self.tokenized_docs)
+            self.bm25 = BM25Okapi(self.tokenized_docs)
 
     def semantic_search(self, query, k = 3):
 

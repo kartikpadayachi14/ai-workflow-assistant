@@ -1,7 +1,7 @@
 from transformers import pipeline
 from app.memory import get_recent_context
 
-generator = pipeline("text-generation", model = "google/flan-t5-base")
+generator = pipeline("text2text-generation", model = "google/flan-t5-base")
 
 def generate_answer(question, retrieved_docs):
 
